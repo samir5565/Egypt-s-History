@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تاريخ مصر والآثار المصرية</title>
+    <link rel="shortcut icon" href="logo icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="/photo/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* أنماط القوائم المنسدلة */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            right: 0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: right;
+            transition: background-color 0.3s;
+        }
+        
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        /* تحسينات شريط التنقل */
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        nav ul li {
+            margin: 0 5px;
+        }
+
+        nav ul li a {
+            padding: 5px 10px;
+        }
+        
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        nav ul li a i {
+            margin-left: 5px;
+            font-size: 0.8em;
+        }
+        
+        .nav-logo-container {
+            margin-right: 5px;
+        }
+        
+        .nav__logo {
+            font-size: 0.6rem;
+            font-weight: 500;
+            color: white;
+            text-decoration: none;
+            margin-left: 10px;
+        }
+        .nav-logo {
+            transform: translateX(15px);
+            height: 50px;
+            width: auto;
+        }
+        
+        .nav-logo {
+            height: 65px;
+            width: auto;
+        }
+        
+        /* تحسينات القوائم المنسدلة */
+        .dropdown-content {
+            background-color: #fff;
+            border: 1px solid #ddd;
+        }
+        
+        .dropdown-content a {
+            color: #333;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .dropdown-content a:last-child {
+            border-bottom: none;
+        }
+        
+        .dropdown:hover > a {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* تأثيرات التمرير */
+        @media (min-width: 768px) {
+            nav.scrolled {
+                padding: 10px 0;
+                background: rgba(0, 0, 0, 0.95);
+            }
+        }
+
+        /* التجاوب مع الأجهزة المختلفة */
+        @media (max-width: 1200px) {
+            .historical-ages, .monuments-grid, .gallery-grid, .videos-grid, .definitions-grid, .books-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .historical-ages, .monuments-grid, .gallery-grid, .videos-grid, .definitions-grid, .books-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            nav ul {
+                justify-content: flex-start;
+                padding: 0 15px;
+            }
+            
+            .nav-logo-container {
+                margin-right: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .historical-ages, .monuments-grid, .gallery-grid, .videos-grid, .definitions-grid, .books-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 10px;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+                width: 100%;
+            }
+            
+            .dropdown-content {
+                position: static;
+                width: 100%;
+                box-shadow: none;
+            }
+            
+            .header-content h1 {
+                font-size: 1.5rem;
+            }
+            
+            .nav-logo-container {
+                width: 100%;
+                justify-content: center;
+                margin-bottom: 10px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .header-content h1 {
+                font-size: 1.2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.3rem;
+            }
+            
+            .section-header h3 {
+                font-size: 1rem;
+            }
+            
+            .modal-content {
+                width: 95%;
+            }
+        }
+
+        /* أنماط جديدة للأقسام المضافة */
+        .definitions-grid, .books-grid, .visit-container, .events-grid {
+            display: grid;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .definition-card, .book-card, .event-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .definition-card:hover, .book-card:hover, .event-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .visit-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .visit-info {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .visit-map {
+            width: 100%;
+            height: 400px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .section-header h3 {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: normal;
+        }
+
+        /* أنماط تبويبات التعريفات الجديدة */
+        .tabs-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .tabs-header {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 12px 25px;
+            background-color: #f5f5f5;
+            border: none;
+            border-radius: 5px 5px 0 0;
+            margin: 0 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #333;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-btn:hover {
+            background-color: #e9e9e9;
+        }
+
+        .tab-btn.active {
+            background-color: #fff;
+            color: #d4af37;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .tabs-content {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 25px;
+        }
+
+        .tab-pane {
+            display: none;
+        }
+
+        .tab-pane.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* أنماط جديدة للتعريفات مشابهة لقسم التاريخ */
+        .historical-ages, .definitions-grid, .books-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .age-card, .definition-card, .book-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .definition-card:hover, .book-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .definition-image, .book-image {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .definition-image img, .book-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .definition-card:hover .definition-image img,
+        .book-card:hover .book-image img {
+            transform: scale(1.05);
+        }
+
+        .definition-overlay, .book-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .definition-card:hover .definition-overlay,
+        .book-card:hover .book-overlay {
+            opacity: 1;
+        }
+
+        .definition-content, .book-content {
+            padding: 15px;
+        }
+
+        .definition-content h3, .book-content h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .definition-content p, .book-content p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .details-btn, .download-btn {
+            background-color: #d4af37;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background-color 0.3s;
+            display: block;
+            width: 100%;
+            text-align: center;
+        }
+
+        .details-btn:hover, .download-btn:hover {
+            background-color: #c19b2e;
+        }
+
+        /* التجاوب مع الأجهزة المختلفة لقسم التعريفات */
+        @media (max-width: 1200px) {
+            .historical-ages, .definitions-grid, .books-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .historical-ages, .definitions-grid, .books-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .historical-ages, .definitions-grid, .books-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .tabs-header {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        
+            .tab-btn {
+                border-radius: 5px;
+                margin: 5px 0;
+                border-bottom: none;
+                border-left: 3px solid transparent;
+            }
+            
+            .tab-btn.active {
+                border-left: 3px solid #d4af37;
+                border-bottom: none;
+            }
+        }
+
+        /* أنماط خاصة بقسم الكتب */
+        .books-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .books-filter input, .books-filter select {
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .books-filter button {
+            padding: 10px 20px;
+            background-color: #d4af37;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .books-filter button:hover {
+            background-color: #c19b2e;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+            gap: 5px;
+        }
+
+        .pagination button {
+            padding: 8px 15px;
+            background-color: #f5f5f5;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .pagination button:hover {
+            background-color: #e9e9e9;
+        }
+
+        .pagination button.active {
+            background-color: #d4af37;
+            color: white;
+        }
+
+        .book-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .book-author {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .book-pages {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* أنماط جديدة لتحسين تجربة التحميل */
+        .download-options {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .download-option {
+            background-color: #f5f5f5;
+            padding: 10px 15px;
+            border-radius: 5px;
+            color: #333;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .download-option:hover {
+            background-color: #e9e9e9;
+        }
+
+        .download-btn.full-width {
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        /* أنماط التحميل للكتب */
+        .book-download-section {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        /* أنماط التنقل بين الصفحات */
+        .pagination-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .page-size-selector {
+            margin-right: 15px;
+        }
+
+        /* رسالة عدم وجود نتائج */
+        .no-results {
+            text-align: center;
+            grid-column: 1 / -1;
+            padding: 30px;
+            color: #666;
+            font-size: 1.2rem;
+        }
+
+        /* تحسينات للأجهزة الصغيرة */
+        @media (max-width: 576px) {
+            .books-filter {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .download-options {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home">
+        <video autoplay muted loop playsinline id="header-video">
+            <source src="kgty.mp4" type="video/mp4">
+        </video>
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <h1>الآثار المصرية عبر العصور</h1>
+            <h1>استكشف روائع الحضارة المصرية من الفراعنة حتى العصر الحديث في رحلة عبر الزمن</h1>
+            <div class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <button class="video-play-button" style="display: none;">
+                <i class="fas fa-play"></i> تشغيل الفيديو
+            </button>
+        </div>
+    </header>
+
+    <!-- Nav bar-->
+    <nav id="mainNav">
+        <div class="nav-logo-container">
+            <a href="#" class="nav__logo"><i class="fa-solid fa-ankh"></i> إنها مصر</a>
+            <img src="logo icon.png" alt="لوجو الموقع" class="nav-logo">
+        </div>
+
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">عن الموقع</a></li>
+            <li class="dropdown">
+                <a href="#definitions">تعريفات ومفاهيم <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#terms">مصطلحات أثرية</a>
+                    <a href="#symbols">رموز فرعونية</a>
+                    <a href="#techniques">تقنيات بناء</a>
+                    <a href="#archaeology">علم الآثار</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#history">تاريخ مصر <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#pharaonic">العصر الفرعوني</a>
+                    <a href="#greco-roman">العصر اليوناني الروماني</a>
+                    <a href="#coptic">العصر القبطي</a>
+                    <a href="#islamic">العصر الإسلامي</a>
+                    <a href="#modern">العصر الحديث</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#books">كتب ومقالات <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#research">أبحاث علمية</a>
+                    <a href="#publications">منشورات</a>
+                    <a href="#references">مراجع</a>
+                    <a href="#journals">دوريات</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#news">الأخبار <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#latest-news">أخر الأخبار</a>
+                    <a href="#gallery">معرض الصور</a>
+                    <a href="#videos">فيديوهات</a>
+                    <a href="#events">فعاليات</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#interests">إهتمامات <i class="fas fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#arts">محبي الفنون</a>
+                    <a href="#history-lovers">التاريخ</a>
+                    <a href="#civilization">الحضارة</a>
+                    <a href="#special-needs">ذوي الهمم</a>
+                    <a href="#kids">الأطفال</a>
+                </div>
+            </li>
+            <li><a href="#Team">الإدارة</a></li>
+            <li><a href="#visit">لزيارتنا</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <!-- About Us Section -->
+        <section id="about" class="section about-section">
+            <h2>من نحن</h2>
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>مشروع الآثار المصرية</h3>
+                        <h4> نحن مؤسسي إتحاد الأثريين المصريين في ظل الواقع المرير الذى تعيشه المنظومه الاثريه من فرقه وعدم اتحاد إلى إنشاء وتأسيس أول اتحاد رسمى يجمع كل أثريين مصر كمنظومه واحده وكيان واحد وتكتل واحد والذي سيكون بمثابة كيان قادر على الدفاع عن حقوق الأثريين فى ظل غياب واضح لدور نقابه الأثريين وغياب واضح لمن يدافع عن حقوق الأثريين في وقت إنشغل فيه البعض عن مصالح ومشاكل الأثريين وما يعانوه من مشاكل فكان لابد علينا الا نقف مكتوفى الايدى تجاه كل ما يحدث حولنا فالثوره اول من اشعل نارها هم الشباب ولن ننتظر الامور تجرى كما يحبها اصحاب المصالح الشخصيه بل سنكون فاعلين وايجابين فى الفتره القادمه ومن اجل هذا كله صممنا على ان نقوم بتأسيس اتحاد الاثريين المصريين
+فكر الاتحاد: هو أن من يقوم باداره لجان الاتحاد سوف يكونوا من الشباب الذى سوف يتم اختيارهم بعنايه شديده سيتم اختيار الاكفأ فى كل اللجان من يستطيع ان يفكر ويبدع ويقدم حلول لمشاكل الأثريين ومن يستطيع أن يفكر ويبدع ويقدم حلول ليعيش الأثرى حياه كريمه فلسنا اقل من غيرنا بل نحن حماة التراث والحضارة ثم سنختار رئيسا للاتحاد يكون رجل اثرى له ثقل كبير فى الوسط الاثرى حتى نملك مقومات النجاح القوه والحكمه والشباب .. وقد فكر الاتحاد في أن يصبح كيان كبير ذي ثقل وكلمه مسموعه وتأثير واضح فى الوسط الأثرى حتى يكون قادر على الحل الفعلى لمشاكل الأثريين وليس مجرد تصريحات.
+اهداف الاتحاد:
+<p>1- تجميع كل أثريين مصر من كل بقاع المحروسه فى كيان واحد يد واحده كلمه واحده</p>
+<p>2- الدفاع عن حقوق الأثريين واللسان المتحدث عنهم وسنكون بإذن الله عند حسن ظن اثارى مصر</p>
+<p>3- توفير حياه كريمه اجتماعيا واقتصاديا للاثرى المصرى</p>
+<p>4- عمل ندوات ومؤتمرات علميه كبيره يحضرها اثريين مصريين واخرون اجانب لتثقيف الاثرى المصرى وزياده وعيه الاثرى</p>
+<p>5- فكره جديده سنقوم بأذن الله بتطبيقها وهى عمل صندوق تكافل اجتماعى للأثريين المصريين سيقوم على التبرعات من الاثريين وللاثريين حيث ستكون هناك لجنه مختصه ستكون مسئوله عن الصندوق وفكره الصندوق هى مساعده من يمر من الاثريين بظروف اقتصاديه سيئه او اى ضائقه مادية أو إقتصادية أو صحية أو إجتماعية .</p>
+إتحاد الآثريين المصريين (كيان واحد..يد واحدة.. كلمه واحدة)</p>
+                        <p>هدفنا الرئيسي هو نشر المعرفة عن التراث المصري العريق وجعلها متاحة للجميع بطريقة سهلة وممتعة.</p>
+                        <h3>رؤيتنا</h3>
+                        <p>أن نكون المصدر الأول الموثوق للمعلومات عن الآثار المصرية على الإنترنت.</p>
+                        <p>أن نساهم في الحفاظ على التراث المصري ونشره عالمياً</h3>
+                        <h3>مهمتنا</h3>
+                        <ul>
+                            <li>تقديم معلومات دقيقة وموثقة عن الآثار المصرية</li>
+                            <li>تسهيل الوصول إلى المعرفة التاريخية للجميع</li>
+                            <li>الحفاظ على التراث الثقافي المصري</li>
+                            <li>تشجيع السياحة الثقافية في مصر</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Definitions section - التعديل الجديد -->
+        <section id="definitions" class="section">
+            <div class="section-header">
+                <h2>تعريفات ومفاهيم أثرية</h2>
+                <h3>تعرف على المصطلحات الأثرية والرموز الفرعونية وتقنيات البناء القديمة</h3>
+            </div>
+            
+            <div class="definitions-grid">
+                <div class="definition-card">
+                    <div class="definition-image">
+                        <img src="مصطلحات أثرية.jpg" alt="مصطلحات أثرية">
+                        <div class="definition-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="definition-content">
+                        <h3>مصطلحات أثرية</h3>
+                        <p>نظام الكتابة الذي استخدمه المصريون القدماء، يتكون من رموز تصويرية تمثل أصواتًا وأفكارًا.</p>
+                        <button class="details-btn" data-definition="terms">المزيد من التفاصيل</button>
+                    </div>
+                </div>
+                
+                <div class="definition-card">
+                    <div class="definition-image">
+                        <img src="رموز فرعونية.jpg" alt="رموز فرعونية">
+                        <div class="definition-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="definition-content">
+                        <h3>رموز فرعونية</h3>
+                        <p>الرموز الدينية والثقافية التي استخدمها المصريون القدماء للتعبير عن معتقداتهم وقيمهم.</p>
+                        <button class="details-btn" data-definition="symbols">المزيد من التفاصيل</button>
+                    </div>
+                </div>
+                
+                <div class="definition-card">
+                    <div class="definition-image">
+                        <img src="تقنيات بناء.jpg" alt="تقنيات بناء">
+                        <div class="definition-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="definition-content">
+                        <h3>تقنيات بناء</h3>
+                        <p>الأساليب والطرق المتقدمة التي استخدمها المصريون القدماء في تشييد الأهرامات والمعابد.</p>
+                        <button class="details-btn" data-definition="techniques">المزيد من التفاصيل</button>
+                    </div>
+                </div>
+                
+                <div class="definition-card">
+                    <div class="definition-image">
+                        <img src="علم الأثار.jpg" alt="علم الأثار">
+                        <div class="definition-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="definition-content">
+                        <h3>علم الآثار</h3>
+                        <p>الدراسة العلمية للتاريخ والماضي الإنساني من خلال تحليل البقايا المادية.</p>
+                        <button class="details-btn" data-definition="archaeology">المزيد من التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historical ages -->
+        <section id="history" class="section">
+            <div class="section-header">
+                <h2>مرحبًا بكم في رحلة عبر تاريخ مصر العريق</h2>
+                <h3 class="section-subtitle">يقدم هذا الموقع نظرة شاملة على الآثار المصرية عبر العصور المختلفة، من الحضارة الفرعونية العظيمة حتى الاكتشافات الأثرية الحديثة، في تجربة بصرية وتفاعلية مميزة.</h3>
+            </div>
+            <div class="historical-ages">
+                <div class="age-card" data-age="pharaonic">
+                    <div class="age-image">
+                        <img src="photo/العصر الفرعوني.jpg" alt="العصر الفرعوني">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>العصر الفرعوني</h3>
+                        <p class="age-period">3100 ق.م - 332 ق.م</p>
+                        <p class="age-summary">شهد بناء الأهرامات والمعابد العظيمة وتطور الكتابة الهيروغليفية</p>
+                        <div class="age-badge">أشهر العصور</div>
+                    </div>
+                </div>
+                
+                <div class="age-card" data-age="greco">
+                    <div class="age-image">
+                        <img src="greco.jpg" alt="العصر اليوناني">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>العصر اليوناني</h3>
+                        <p class="age-period">332 ق.م - 641 م</p>
+                        <p class="age-summary">حكم البطالمة ثم الرومان، وشهد بناء مكتبة الإسكندرية</p>
+                    </div>
+                </div>
+                
+                <div class="age-card" data-age="roman">
+                    <div class="age-image">
+                        <img src="roman.jpg" alt="العصر الروماني">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>العصر الروماني</h3>
+                        <p class="age-period">641 م - 1517 م</p>
+                        <p class="age-summary">شهد بناء القاهرة الفاطمية والجامع الأزهر</p>
+                    </div>
+                </div>
+
+                <div class="age-card" data-age="coptic">
+                    <div class="age-image">
+                        <img src="coptic.jpg" alt="العصر القبطي">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>العصر القبطي</h3>
+                        <p class="age-period">641 م - 1517 م</p>
+                        <p class="age-summary">شهد بناء القاهرة الفاطمية والجامع الأزهر</p>
+                    </div>
+                </div>
+
+                <div class="age-card" data-age="islamic">
+                    <div class="age-image">
+                        <img src="islamic.jpeg" alt="العصر الإسلامي">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>العصر الإسلامي</h3>
+                        <p class="age-period">641 م - 1517 م</p>
+                        <p class="age-summary">شهد بناء القاهرة الفاطمية والجامع الأزهر</p>
+                    </div>
+                </div>
+
+                <div class="age-card" data-age="refundable">
+                    <div class="age-image">
+                        <img src="refundable.jpeg" alt="أثار مُستردة">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>أثار مُستردة</h3>
+                        <p class="age-period">641 م - 1517 م</p>
+                        <p class="age-summary">شهد بناء القاهرة الفاطمية والجامع الأزهر</p>
+                    </div>
+                </div>
+
+                <div class="age-card" data-age="Modern discoveries">
+                    <div class="age-image">
+                        <img src="Modern discoveries.jpeg" alt="الإكتشافات الحديثة">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>الإكتشافات الحديثة</h3>
+                        <p class="age-period">641 م - 1517 م</p>
+                        <p class="age-summary">شهد بناء القاهرة الفاطمية والجامع الأزهر</p>
+                    </div>
+                </div>
+                
+                <div class="age-card" data-age="Historic buildings">
+                    <div class="age-image">
+                        <img src="Historic buildings.jpg" alt="المباني الأثرية">
+                        <div class="age-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="age-content">
+                        <h3>المباني الأثرية</h3>
+                        <p class="age-period">1517 م - الآن</p>
+                        <p class="age-summary">شهد بناء قناة السويس وتطور مصر المعاصرة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Books section - التعديل الجديد -->
+        <section id="books" class="section">
+            <div class="section-header">
+                <h2>كتب ومقالات</h2>
+                <h3>مكتبة ضخمة تحتوي على ملايين الكتب والمقالات الأثرية</h3>
+            </div>
+
+            <div class="books-filter">
+                <input type="text" id="book-search" placeholder="ابحث عن كتاب أو مقال...">
+                <select id="book-category">
+                    <option value="">جميع التصنيفات</option>
+                    <option value="history">تاريخ مصر</option>
+                    <option value="archaeology">علم الآثار</option>
+                    <option value="architecture">عمارة فرعونية</option>
+                    <option value="religion">ديانة فرعونية</option>
+                    <option value="language">لغة هيروغليفية</option>
+                </select>
+                <select id="book-period">
+                    <option value="">جميع العصور</option>
+                    <option value="pharaonic">عصر فرعوني</option>
+                    <option value="greco-roman">عصر يوناني روماني</option>
+                    <option value="coptic">عصر قبطي</option>
+                    <option value="islamic">عصر إسلامي</option>
+                    <option value="modern">عصر حديث</option>
+                </select>
+                <button id="filter-btn">تصفية</button>
+                <div class="page-size-selector">
+                    <select id="page-size">
+                        <option value="8">8 كتب لكل صفحة</option>
+                        <option value="16">16 كتابًا لكل صفحة</option>
+                        <option value="24">24 كتابًا لكل صفحة</option>
+                        <option value="32">32 كتابًا لكل صفحة</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="books-grid" id="books-container">
+                <!-- سيتم ملء هذا القسم ديناميكيًا باستخدام JavaScript -->
+            </div>
+
+            <div class="pagination-controls">
+                <div class="pagination" id="pagination">
+                    <!-- سيتم ملء هذا القسم ديناميكيًا باستخدام JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- News section -->
+        <section id="news" class="section">
+            <div class="section-header">
+                <h2>أخر الأخبار الأثرية</h2>
+                <h3>أحدث الاكتشافات والأخبار في عالم الآثار المصرية</h3>
+            </div>
+            <div class="news-container">
+                <div class="news-card">
+                    <img src="photo/news1.jpg" alt="اكتشاف جديد">
+                    <div class="news-content">
+                        <span class="news-date">15 يونيو 2025</span>
+                        <h3>اكتشاف مقبرة جديدة في سقارة</h3>
+                        <p>اكتشف فريق أثري مصري مقبرة تعود لعصر الأسرة الخامسة في منطقة سقارة الأثرية</p>
+                        <a href="#" class="read-more">قراءة المزيد</a>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <img src="photo/news2.jpg" alt="معرض دولي">
+                    <div class="news-content">
+                        <span class="news-date">3 مايو 2025</span>
+                        <h3>معرض الآثار المصرية في لندن</h3>
+                        <p>افتتاح معرض "كنوز الفراعنة" في المتحف البريطاني بمشاركة 150 قطعة أثرية</p>
+                        <a href="#" class="read-more">قراءة المزيد</a>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <img src="photo/news3.jpg" alt="ترميم آثار">
+                    <div class="news-content">
+                        <span class="news-date">22 أبريل 2025</span>
+                        <h3>انتهاء ترميم معبد إدفو</h3>
+                        <p>انتهت وزارة الآثار من مشروع ترميم معبد إدفو بعد 3 سنوات من العمل</p>
+                        <a href="#" class="read-more">قراءة المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery section -->
+        <section id="gallery" class="section">
+            <h2>معرض الصور</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="photo/4.jpeg" alt="تمثال أبو الهول">
+                    <div class="image-caption">تمثال أبو الهول العظيم</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photo/5.jpeg" alt="معبد الكرنك">
+                    <div class="image-caption">معبد الكرنك في الأقصر</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="photo/6.jpeg" alt="المتحف المصري">
+                    <div class="image-caption">المتحف المصري في التحرير</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="saqara_pyramid.jpeg" alt="هرم زوسر المدرج">
+                    <div class="image-caption">هرم زوسر المدرج</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="greco-roman museum.jpg" alt="المتحف اليوناني الروماني">
+                    <div class="image-caption">المتحف اليوناني الروماني</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="Elras ElSoda temple.jpg" alt="معبد الراس السودا">
+                    <div class="image-caption">معبد الرأس السوداء</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Videos section -->
+        <section id="videos" class="section">
+            <h2>الفيديوهات</h2>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/example1" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>جولة داخل الأهرامات</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/example2" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>أسرار وادي الملوك</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/example3" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>اكتشافات أثرية حديثة</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events section -->
+        <section id="events" class="section">
+            <div class="section-header">
+                <h2>فعاليات قادمة</h2>
+                <h3>المؤتمرات والمعارض والأنشطة الأثرية القادمة</h3>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <img src="photo/event1.jpg" alt="مؤتمر الآثار">
+                    <div class="event-content">
+                        <span class="event-date">15-17 يوليو 2025</span>
+                        <h3>المؤتمر الدولي للآثار المصرية</h3>
+                        <p>القاهرة - مركز المؤتمرات</p>
+                        <button class="register-btn">التسجيل</button>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <img src="photo/event2.jpg" alt="ورشة عمل">
+                    <div class="event-content">
+                        <span class="event-date">5 أغسطس 2025</span>
+                        <h3>ورشة عمل عن الترميم الأثري</h3>
+                        <p>المتحف المصري الكبير</p>
+                        <button class="register-btn">التسجيل</button>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <img src="photo/event3.jpg" alt="جولة أثرية">
+                    <div class="event-content">
+                        <span class="event-date">12 سبتمبر 2025</span>
+                        <h3>جولة في آثار الأقصر</h3>
+                        <p>الأقصر - معبد الكرنك</p>
+                        <button class="register-btn">التسجيل</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests section -->
+        <section id="interests" class="section">
+            <div class="section-header">
+                <h2>للمهتمين بالآثار</h2>
+                <h3>مواد مخصصة لمختلف الفئات المهتمة بالآثار المصرية</h3>
+            </div>
+            <div class="interests-container">
+                <div class="interest-tab">
+                    <button class="tab-btn active" data-tab="arts">لمحبي الفنون</button>
+                    <button class="tab-btn" data-tab="history">لعشاق التاريخ</button>
+                    <button class="tab-btn" data-tab="kids">للأطفال</button>
+                    <button class="tab-btn" data-tab="special-needs">لذوي الهمم</button>
+                </div>
+                
+                <div class="interest-content">
+                    <div id="arts" class="tab-pane active">
+                        <h3>الفنون الفرعونية</h3>
+                        <p>استكشف جمال الفن المصري القديم من خلال مجموعة مختارة من اللوحات والمنحوتات</p>
+                        <div class="arts-gallery">
+                            <img src="photo/art1.jpg" alt="فن فرعوني">
+                            <img src="photo/art2.jpg" alt="نقوش">
+                            <img src="photo/art3.jpg" alt="تماثيل">
+                        </div>
+                    </div>
+                    
+                    <div id="history" class="tab-pane">
+                        <h3>رحلة عبر التاريخ</h3>
+                        <p>تعرف على الأحداث التاريخية الكبرى التي شكلت حضارة مصر القديمة</p>
+                    </div>
+                    
+                    <div id="kids" class="tab-pane">
+                        <h3>عالم الفراعنة الصغار</h3>
+                        <p>مواد تعليمية ممتعة مصممة خصيصًا للأطفال لتعريفهم بالحضارة المصرية</p>
+                    </div>
+                    
+                    <div id="special-needs" class="tab-pane">
+                        <h3>آثار للجميع</h3>
+                        <p>مواد مخصصة لذوي الاحتياجات الخاصة لتمكينهم من الاستمتاع بالتراث المصري</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="Team" class="section">
+            <h2>مجلس الإدارة</h2>
+            <div class="monuments-grid">
+                <div class="monument-card">
+                    <img src="DrAyman1.png" alt="د. أيمن وزيري">
+                    <h3>د . أيمن عبد الفتاح حسن وزيري</h3>
+                    <p>أستاذ الآثار والحضارة المصرية المساعد من المجلس الأعلى للجامعات المصرية (جمهورية مصر العربية)</p>
+                    <button class="details-btn" data-monument="pyramids">المزيد من التفاصيل</button>
+                </div>
+                
+                <div class="monument-card">
+                    <img src="DrAyman2.png" alt="أمير يوسف البغدادي">
+                    <h3>أمير يوسف البغدادي</h3>
+                    <p>رئيس مجلس إدارة شركة أسود الكربون</p>
+                    <button class="details-btn" data-monument="abu-simbel">المزيد من التفاصيل</button>
+                </div>
+                
+                <div class="monument-card">
+                    <img src="photo/3.jpeg" alt="محمد علي سليمان">
+                    <h3>محمد علي سليمان</h3>
+                    <p>رئيس مجلس إدارة مجموعة كوينزلاند للتجارة والاستثمار</p>
+                    <button class="details-btn" data-monument="kings-valley">المزيد من التفاصيل</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visit section -->
+        <section id="visit" class="section">
+            <div class="section-header">
+                <h2>لزيارتنا</h2>
+                <h3>زورونا في مقر اتحاد الآثريين المصريين</h3>
+            </div>
+            <div class="visit-container">
+                <div class="visit-info">
+                    <h3>معلومات الزيارة</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> العنوان: 15 شارع رمسيس، القاهرة، مصر</p>
+                    <p><i class="fas fa-phone"></i> الهاتف: +202 12345678</p>
+                    <p><i class="fas fa-envelope"></i> البريد الإلكتروني: info@egyptian-antiquities.com</p>
+                    <p><i class="fas fa-clock"></i> أوقات العمل: من الأحد إلى الخميس، 9 صباحًا - 4 مساءً</p>
+                </div>
+                
+                <div class="visit-map">
+                    <!-- خريطة جوجل -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.676254579854!2d31.2339095151148!3d30.04455848188313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458409e8f5d1f9f%3A0x3f8d0b9b5c1b1e1e!2sEgyptian%20Museum!5e0!3m2!1sen!2seg!4v1620000000000!5m2!1sen!2seg" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+               <i class="fa-solid fa-ankh"></i>
+                <span>إنها مصر</span>
+            </div>
+            <p>موقع تاريخ مصر والآثار المصرية 2025</p>
+            <p>Designed by Ahmed and Adam</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Historical ages details window -->
+    <div id="age-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="age-modal-title"></h2>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="age-modal-image" src="" alt="">
+                    <div class="image-overlay">
+                        <span id="age-modal-period"></span>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <div class="modal-highlights">
+                        <h3>أبرز الإنجازات</h3>
+                        <ul id="age-highlights"></ul>
+                    </div>
+                    <div class="modal-description">
+                        <h3>معلومات مفصلة</h3>
+                        <div id="achievement-details">
+                            <p class="initial-message">اضغط على أي إنجاز في القائمة لعرض التفاصيل هنا</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pop up monuments details window -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div class="modal-body">
+                <img id="modal-image" src="" alt="">
+                <p id="modal-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Team Modal -->
+    <div id="teamModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2 id="modalName"></h2>
+            <p id="modalPosition" class="modal-position"></p>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modalImg" src="" alt="صورة العضو">
+                </div>
+                <div class="modal-details">
+                    <div class="modal-bio" id="modalBio"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Book Details Modal -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="book-modal-title"></h2>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="book-modal-image" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <div class="book-meta">
+                        <span id="book-modal-author"></span>
+                        <span id="book-modal-pages"></span>
+                    </div>
+                    <div id="book-modal-description"></div>
+                    <div class="book-download-section">
+                        <h3>خيارات التحميل</h3>
+                        <div class="download-options">
+                            <a href="#" class="download-option" id="pdf-download"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="download-option" id="word-download"><i class="fas fa-file-word"></i> Word</a>
+                            <a href="#" class="download-option" id="zip-download"><i class="fas fa-file-archive"></i> ZIP</a>
+                        </div>
+                        <a href="#" class="download-btn full-width" id="full-download">تحميل الكتاب كامل</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // بيانات أعضاء الفريق
+        const teamMembers = {
+            '1': {
+                name: 'د. أيمن وزيري',
+                position: 'رئيس اتحاد الاثريين المصريين',
+                image: 'Egypt_s History Website\DrAyman1.jpg.jpg',
+                bio: 'يمتلك الأسئلة، ملك الزيادات صرف تزيد على "كثرياً" تقليد'
+            },
+            '2': {
+                name: 'فراغة الفزيد',
+                position: 'مدير عام الملكية الخاصة والاستشارات العطارية',
+                image: 'https://via.placeholder.com/800x600',
+                bio: 'يمتلك الأسئلة محمد وهني حسن تزيد على "كثرياً" معنا'
+            },
+            '3': {
+                name: 'حسن الجشي',
+                position: 'الرئيس التصديق و رئيس المصرفية الاستشارية',
+                image: 'https://via.placeholder.com/800x600',
+                bio: `<h3>حسن الجشي</h3>
+                <p>الرئيس التنفيذي و رئيس المصرفية الاستثمارية</p>
+                <p>يشغل الأسئلة حسن الجشي منصب الرئيس التنفيذي لشركة الملز المالية. قبل انضمامه لشركة الملز المالية شغل الأسئلة حسن الجشي عدة مناصب قيادية في شركات استثمارية عريقة ورائدة كان منصب رئيس أسواق رأس المال في شركة الأهلي المالية التابعة للبنك الأهلي السعودي، ومنصب رئيس المصرفية الاستثمارية في شركة سامبا كابيتال التابعة لمجموعة سامبا المالية، ومنصب رئيس مجموعة تمويل الشركات في شركة الاستثمار كابيتال التابعة للبنك السعودي للاستثمار.</p>
+                <p>يمتلك الأسئلة حسن الجشي خبرة مهنية واسعة في المجال الاستثماري وأسواق رأس المال محليا وأقليميا و دوليا، حيث قاد من خلال مناصبه القيادية التي شغلها مجموعة كبيرة من أهم الصفقات الاستثمارية.</p>
+                <p>الأسئلة حسن الجشي حاصل على درجة البكالوريوس في الإدارة المالية من جامعة المالك فقد للبتزول والمعلان ودرجة الماجستير في الإدارة المالية من جامعة جورج والشنطن بالولايات المتحدة الأمريكية.</p>`
+            }
+        };
+
+        // بيانات الكتب - يمكن استبدال هذا بمصدر بيانات خارجي (API أو JSON)
+        const booksData = [];
+        
+        // إنشاء 1000 كتاب افتراضي
+        for (let i = 1; i <= 1000; i++) {
+            const categories = ['history', 'archaeology', 'architecture', 'religion', 'language'];
+            const periods = ['pharaonic', 'greco-roman', 'coptic', 'islamic', 'modern'];
+            
+            booksData.push({
+                id: i,
+                title: `كتاب الآثار المصرية الجزء ${i}`,
+                author: `مؤلف ${Math.ceil(i / 100)}`,
+                pages: 200 + (i % 100),
+                image: `photo/book${(i % 8) + 1}.jpg`, // استخدام 8 صور متكررة
+                category: categories[i % 5],
+                period: periods[i % 5],
+                description: `هذا كتاب رقم ${i} عن الآثار المصرية يحتوي على معلومات قيمة عن الحضارة المصرية القديمة وتاريخها العريق. الكتاب يقدم تحليلًا شاملًا لفترة ${periods[i % 5]} مع صور توضيحية ونصوص تاريخية دقيقة.`,
+                highlights: [
+                    `الفصل الأول: مقدمة عن التاريخ المصري ${i}`,
+                    `الفصل الثاني: التحف الأثرية ${i}`,
+                    `الفصل الثالث: تقنيات البناء ${i}`,
+                    `الفصل الرابع: الحياة اليومية ${i}`
+                ],
+                pdfUrl: `/pdfs/book${i}.pdf`,
+                wordUrl: `/pdfs/book${i}.docx`,
+                zipUrl: `/pdfs/book${i}.zip`
+            });
+        }
+
+        // متغيرات التصفية والترتيب
+        let currentPage = 1;
+        let pageSize = 8;
+        let filteredBooks = [...booksData];
+
+        // تهيئة الصفحة عند التحميل
+        document.addEventListener('DOMContentLoaded', function() {
+            displayBooks();
+            setupPagination();
+            
+            // إعداد مستمعي الأحداث
+            document.getElementById('filter-btn').addEventListener('click', filterBooks);
+            document.getElementById('page-size').addEventListener('change', function() {
+                pageSize = parseInt(this.value);
+                currentPage = 1;
+                displayBooks();
+                setupPagination();
+            });
+            
+            // تأثيرات التمرير لشريط التنقل
+            window.addEventListener('scroll', function() {
+                const nav = document.getElementById('mainNav');
+                if (window.scrollY > 100) {
+                    nav.classList.add('scrolled');
+                } else {
+                    nav.classList.remove('scrolled');
+                }
+            });
+            
+            // إضافة تأثيرات حركة عند التمرير
+            const eraSections = document.querySelectorAll('.era-section');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.style.opacity = 1;
+                            entry.target.style.transform = 'translateY(0)';
+                        }, index * 150);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            eraSections.forEach(section => {
+                section.style.opacity = 0;
+                section.style.transform = 'translateY(50px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+            
+            galleryItems.forEach(item => {
+                item.style.opacity = 0;
+                item.style.transform = 'scale(0.9)';
+                item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(item);
+            });
+            
+            // تبويبات قسم الاهتمامات
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // إزالة النشاط من جميع الأزرار
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    // إضافة النشاط للزر المحدد
+                    this.classList.add('active');
+                    
+                    // إخفاء جميع المحتويات
+                    tabPanes.forEach(pane => pane.classList.remove('active'));
+                    // إظهار المحتوى المحدد
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+
+        // عرض الكتب في الشبكة
+        function displayBooks() {
+            const booksContainer = document.getElementById('books-container');
+            booksContainer.innerHTML = '';
+            
+            const startIndex = (currentPage - 1) * pageSize;
+            const endIndex = startIndex + pageSize;
+            const booksToDisplay = filteredBooks.slice(startIndex, endIndex);
+            
+            if (booksToDisplay.length === 0) {
+                booksContainer.innerHTML = '<p class="no-results">لا توجد نتائج مطابقة لبحثك</p>';
+                return;
+            }
+            
+            booksToDisplay.forEach(book => {
+                const bookCard = document.createElement('div');
+                bookCard.className = 'book-card';
+                bookCard.innerHTML = `
+                    <div class="book-image">
+                        <img src="${book.image}" alt="${book.title}">
+                        <div class="book-overlay">
+                            <i class="fas fa-book-open"></i>
+                            <span>عرض التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="book-content">
+                        <h3>${book.title}</h3>
+                        <div class="book-meta">
+                            <span class="book-author">${book.author}</span>
+                            <span class="book-pages"><i class="fas fa-file-alt"></i> ${book.pages} صفحة</span>
+                        </div>
+                        <p>${book.description.substring(0, 100)}...</p>
+                        <a href="${book.pdfUrl}" class="download-btn" download>تحميل الكتاب</a>
+                    </div>
+                `;
+                
+                bookCard.addEventListener('click', function(e) {
+                    // منع فتح المودال إذا تم النقر على زر التحميل
+                    if (!e.target.classList.contains('download-btn')) {
+                        openBookModal(book);
+                    }
+                });
+                
+                booksContainer.appendChild(bookCard);
+            });
+        }
+
+        // فتح مودال تفاصيل الكتاب
+        function openBookModal(book) {
+            document.getElementById('book-modal-title').textContent = book.title;
+            document.getElementById('book-modal-image').src = book.image;
+            document.getElementById('book-modal-image').alt = book.title;
+            document.getElementById('book-modal-author').textContent = `تأليف: ${book.author}`;
+            document.getElementById('book-modal-pages').innerHTML = `<i class="fas fa-file-alt"></i> ${book.pages} صفحة`;
+            
+            let descriptionHTML = `<p>${book.description}</p><h4>أبرز المحتويات:</h4><ul>`;
+            book.highlights.forEach(item => {
+                descriptionHTML += `<li>${item}</li>`;
+            });
+            descriptionHTML += `</ul>`;
+            
+            document.getElementById('book-modal-description').innerHTML = descriptionHTML;
+            
+            // تعيين روابط التحميل
+            document.getElementById('pdf-download').href = book.pdfUrl;
+            document.getElementById('word-download').href = book.wordUrl;
+            document.getElementById('zip-download').href = book.zipUrl;
+            document.getElementById('full-download').href = book.pdfUrl;
+            
+            document.getElementById('bookModal').style.display = 'block';
+        }
+
+        // تصفية الكتب حسب البحث والفلاتر
+        function filterBooks() {
+            const searchTerm = document.getElementById('book-search').value.toLowerCase();
+            const category = document.getElementById('book-category').value;
+            const period = document.getElementById('book-period').value;
+            
+            filteredBooks = booksData.filter(book => {
+                const matchesSearch = book.title.toLowerCase().includes(searchTerm) || 
+                                      book.author.toLowerCase().includes(searchTerm) ||
+                                      book.description.toLowerCase().includes(searchTerm);
+                const matchesCategory = category === '' || book.category === category;
+                const matchesPeriod = period === '' || book.period === period;
+                
+                return matchesSearch && matchesCategory && matchesPeriod;
+            });
+            
+            currentPage = 1;
+            displayBooks();
+            setupPagination();
+        }
+
+        // إعداد ترقيم الصفحات
+        function setupPagination() {
+            const totalPages = Math.ceil(filteredBooks.length / pageSize);
+            const paginationContainer = document.getElementById('pagination');
+            paginationContainer.innerHTML = '';
+            
+            if (totalPages <= 1) return;
+            
+            // زر الصفحة السابقة
+            if (currentPage > 1) {
+                const prevBtn = document.createElement('button');
+                prevBtn.innerHTML = '<i class="fas fa-angle-double-right"></i>';
+                prevBtn.addEventListener('click', () => {
+                    currentPage--;
+                    displayBooks();
+                    setupPagination();
+                });
+                paginationContainer.appendChild(prevBtn);
+            }
+            
+            // أزرار الصفحات
+            const maxVisiblePages = 5;
+            let startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+            let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+            
+            if (endPage - startPage + 1 < maxVisiblePages) {
+                startPage = Math.max(1, endPage - maxVisiblePages + 1);
+            }
+            
+            for (let i = startPage; i <= endPage; i++) {
+                const pageBtn = document.createElement('button');
+                pageBtn.textContent = i;
+                if (i === currentPage) {
+                    pageBtn.classList.add('active');
+                }
+                pageBtn.addEventListener('click', () => {
+                    currentPage = i;
+                    displayBooks();
+                    setupPagination();
+                });
+                paginationContainer.appendChild(pageBtn);
+            }
+            
+            // زر الصفحة التالية
+            if (currentPage < totalPages) {
+                const nextBtn = document.createElement('button');
+                nextBtn.innerHTML = '<i class="fas fa-angle-double-left"></i>';
+                nextBtn.addEventListener('click', () => {
+                    currentPage++;
+                    displayBooks();
+                    setupPagination();
+                });
+                paginationContainer.appendChild(nextBtn);
+            }
+        }
+
+        // تعريفات البيانات لقسم التعريفات
+        const definitionsData = {
+            'terms': {
+                title: 'مصطلحات أثرية',
+                image: 'مصطلحات أثرية.jpg',
+                description: 'نظام الكتابة الذي استخدمه المصريون القدماء، يتكون من رموز تصويرية تمثل أصواتًا وأفكارًا. الهيروغليفية هي واحدة من أقدم أنظمة الكتابة في العالم، حيث تعود إلى حوالي 3200 قبل الميلاد.',
+                details: [
+                    'الهيروغليفية: نظام الكتابة الرسمي',
+                    'الهيراطيقية: الكتابة المختصرة للكهنة',
+                    'الديموطيقية: الكتابة الشعبية',
+                    'الكرتوش: إطار يحمل اسم الملك'
+                ]
+            },
+            'symbols': {
+                title: 'رموز فرعونية',
+                image: 'رموز فرعونية.jpg',
+                description: 'الرموز الدينية والثقافية التي استخدمها المصريون القدماء للتعبير عن معتقداتهم وقيمهم. هذه الرموز كانت تلعب دورًا أساسيًا في الفن والعمارة والحياة اليومية.',
+                details: [
+                    'عنخ: رمز الحياة الأبدية',
+                    'دjed: رمز الاستقرار والديمومة',
+                    'واس: صولجان القوة والسلطة',
+                    'عين حورس: رمز الحماية والصحة'
+                ]
+            },
+            'techniques': {
+                title: 'تقنيات بناء',
+                image: 'تقنيات بناء.jpg',
+                description: 'الأساليب والطرق المتقدمة التي استخدمها المصريون القدماء في تشييد الأهرامات والمعابد والمقابر، والتي ما زالت تدهش المهندسين حتى اليوم.',
+                details: [
+                    'نقل الأحجار العملاقة عبر النيل',
+                    'أنظمة القياس الدقيقة',
+                    'تقنيات قطع الحجر',
+                    'أنظمة الرفع والجر'
+                ]
+            },
+            'archaeology': {
+                title: 'علم الآثار',
+                image: 'علم الأثار.jpg',
+                description: 'الدراسة العلمية للتاريخ والماضي الإنساني من خلال تحليل البقايا المادية. علم الآثار المصري يختص بدراسة الحضارة المصرية القديمة عبر آلاف السنين.',
+                details: [
+                    'التنقيب الأثري المنهجي',
+                    'تحليل المكتشفات الأثرية',
+                    'التأريخ بالكربون المشع',
+                    'الحفظ والترميم'
+                ]
+            }
+        };
+
+        // فتح تفاصيل التعريفات
+        document.querySelectorAll('.definition-card .details-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const definitionId = this.getAttribute('data-definition');
+                const definition = definitionsData[definitionId];
+                
+                document.getElementById('modal-title').textContent = definition.title;
+                document.getElementById('modal-image').src = definition.image;
+                document.getElementById('modal-image').alt = definition.title;
+                
+                let descriptionHTML = `<p>${definition.description}</p><h4>أبرز النقاط:</h4><ul>`;
+                definition.details.forEach(item => {
+                    descriptionHTML += `<li>${item}</li>`;
+                });
+                descriptionHTML += `</ul><button class="details-btn" onclick="document.getElementById('details-modal').style.display='none'">إغلاق</button>`;
+                
+                document.getElementById('modal-description').innerHTML = descriptionHTML;
+                document.getElementById('details-modal').style.display = 'block';
+            });
+        });
+
+        // فتح مودال الفريق
+        function openModal(memberId) {
+            const member = teamMembers[memberId];
+            document.getElementById('modalName').textContent = member.name;
+            document.getElementById('modalPosition').textContent = member.position;
+            document.getElementById('modalImg').src = member.image;
+            document.getElementById('modalImg').alt = member.name;
+            document.getElementById('modalBio').innerHTML = member.bio;
+            document.getElementById('teamModal').style.display = 'block';
+        }
+        
+        // إغلاق المودال
+        function closeModal() {
+            document.getElementById('teamModal').style.display = 'none';
+        }
+        
+        // إغلاق المودال عند النقر خارج المحتوى
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target == modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        }
+
+        // إغلاق المودال
+        document.querySelectorAll('.close-modal').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.modal').forEach(modal => {
+                    modal.style.display = 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
